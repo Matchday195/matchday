@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:36:47Z",
+ "updated": "2026-11-30T09:10:28Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,7 +7,7 @@
  ],
  "items": [
   {
-   "title": "Transfer Centre LIVE! Wright wants Arsenal to make signing of significance in January",
+   "title": "Transfer Centre LIVE! Wright wants Arsenal to make January signing of significance",
    "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "source": "Sky Sports",
    "published": "2026-11-29T20:00:00Z",
@@ -22,6 +22,15 @@
    "published": "2026-11-29T16:17:49Z",
    "teams": [
     "CRY"
+   ]
+  },
+  {
+   "title": "Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
+   "link": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
+   "source": "The Guardian",
+   "published": "2026-11-25T17:00:31Z",
+   "teams": [
+    "AVL"
    ]
   },
   {
