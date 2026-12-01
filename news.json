@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-01T10:15:12Z",
+ "updated": "2026-12-01T12:50:04Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
-  {
-   "title": "Greenwood signs new deal at Man City",
-   "link": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-   "source": "Sky Sports",
-   "published": "2026-11-30T17:00:00Z",
-   "teams": [
-    "MCI"
-   ]
-  },
   {
    "title": "Arsenal latest: Kroenke in London with transfer talks on the agenda",
    "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -30,17 +21,6 @@
    "source": "Sky Sports",
    "published": "2026-11-30T12:24:00Z",
    "teams": [
-    "MUN"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-11-29T20:00:00Z",
-   "teams": [
-    "ARS",
-    "MCI",
     "MUN"
    ]
   },
@@ -226,13 +206,6 @@
    "link": "https://www.theguardian.com/football/2026/sep/02/premier-league-transfer-window-club-analysis-summer-2026",
    "source": "The Guardian",
    "published": "2026-09-02T08:30:27Z",
-   "teams": []
-  },
-  {
-   "title": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-   "link": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-   "source": "The Guardian",
-   "published": "2026-09-01T12:12:32Z",
    "teams": []
   }
  ]
