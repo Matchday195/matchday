@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-02T17:55:40Z",
+ "updated": "2026-12-02T19:56:47Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
-  {
-   "title": "Man Utd latest: Director of recruitment Vivell signs new contract",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-02T10:00:00Z",
-   "teams": [
-    "MUN"
-   ]
-  },
   {
    "title": "Ten of the best-value deals from this summer’s transfer window",
    "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
@@ -141,20 +132,6 @@
    "link": "https://www.theguardian.com/football/2026/sep/03/premier-league-transfer-window-expensive-midfielders-enzo-fernandez-elliot-anderson-sandro-tonali",
    "source": "The Guardian",
    "published": "2026-09-03T07:00:46Z",
-   "teams": []
-  },
-  {
-   "title": "‘A commodity’: Ismaïla Sarr’s agent wants respect for African players in transfer deals",
-   "link": "https://www.theguardian.com/football/2026/sep/02/a-commodity-ismaila-sarrs-agent-wants-respect-for-african-players-in-transfer-deals",
-   "source": "The Guardian",
-   "published": "2026-09-02T19:29:01Z",
-   "teams": []
-  },
-  {
-   "title": "Premier League money has lost all meaning amid chaotic spectacle of excess | Barney Ronay",
-   "link": "https://www.theguardian.com/football/2026/sep/02/premier-league-spending-transfer-window-summer-2026-chelsea-enzo-fernandez",
-   "source": "The Guardian",
-   "published": "2026-09-02T19:00:32Z",
    "teams": []
   }
  ]
