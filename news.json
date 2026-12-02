@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:49:08Z",
+ "updated": "2026-12-02T17:55:40Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -156,25 +156,6 @@
    "source": "The Guardian",
    "published": "2026-09-02T19:00:32Z",
    "teams": []
-  },
-  {
-   "title": "Balogun pulled out of Everton move over handling of his medical, claim Monaco",
-   "link": "https://www.theguardian.com/football/2026/sep/02/folarin-balogun-transfer-deadline-day-collapse-monaco-everton-lamine-camara-chelsea",
-   "source": "The Guardian",
-   "published": "2026-09-02T17:46:40Z",
-   "teams": [
-    "EVE",
-    "ASM"
-   ]
-  },
-  {
-   "title": "Richarlison could still leave Tottenham as Trabzonspor weigh up bid for striker",
-   "link": "https://www.theguardian.com/football/2026/sep/02/richarlison-could-still-leave-tottenham-as-trabzonspor-weigh-up-bid-for-striker",
-   "source": "The Guardian",
-   "published": "2026-09-02T17:11:00Z",
-   "teams": [
-    "TOT"
-   ]
   }
  ]
 }
