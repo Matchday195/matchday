@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-03T19:26:16Z",
+ "updated": "2026-12-03T21:31:52Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
-  {
-   "title": "Liverpool latest: Young defender signs new contract",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-03T16:00:00Z",
-   "teams": [
-    "LIV"
-   ]
-  },
   {
    "title": "Ten of the best-value deals from this summer’s transfer window",
    "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
@@ -61,15 +52,6 @@
    "source": "The Guardian",
    "published": "2026-09-04T16:53:12Z",
    "teams": []
-  },
-  {
-   "title": "Andoni Iraola defends Liverpool opting against throwing ‘crazy money’ at short-term fixes",
-   "link": "https://www.theguardian.com/football/2026/sep/03/andoni-iraola-defends-liverpool-transfer-strategy-turned-down-options",
-   "source": "The Guardian",
-   "published": "2026-09-03T21:30:10Z",
-   "teams": [
-    "LIV"
-   ]
   }
  ]
 }
