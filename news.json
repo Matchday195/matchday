@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:21:52Z",
+ "updated": "2026-12-04T15:39:52Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,21 +7,28 @@
  ],
  "items": [
   {
+   "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+   "source": "The Guardian",
+   "published": "2026-12-04T15:33:06Z",
+   "teams": [
+    "LIV"
+   ]
+  },
+  {
+   "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
+   "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+   "source": "The Guardian",
+   "published": "2026-12-04T14:41:40Z",
+   "teams": []
+  },
+  {
    "title": "Liverpool latest: Nyoni signs new long-term contract",
    "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
    "published": "2026-12-04T14:05:00Z",
    "teams": [
     "LIV"
-   ]
-  },
-  {
-   "title": "Euro latest: Valverde pens new Real Madrid contract",
-   "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-   "source": "Sky Sports",
-   "published": "2026-12-04T12:12:00Z",
-   "teams": [
-    "RMA"
    ]
   },
   {
@@ -41,6 +48,13 @@
    "teams": [
     "ARS"
    ]
+  },
+  {
+   "title": "Transfer Centre LIVE! No plans to send Dowman on loan, says Arteta",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-11-04T14:18:00Z",
+   "teams": []
   },
   {
    "title": "Ten of the best-value deals from this summer’s transfer window",
