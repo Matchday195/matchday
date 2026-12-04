@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:39:52Z",
+ "updated": "2026-12-04T17:05:30Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -10,10 +10,17 @@
    "title": "Pochettino says United ‘not in the best mental state’; Nyoni signs six-year Liverpool deal: football – live",
    "link": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
    "source": "The Guardian",
-   "published": "2026-12-04T15:33:06Z",
+   "published": "2026-12-04T16:48:50Z",
    "teams": [
     "LIV"
    ]
+  },
+  {
+   "title": "Scot Prem: O'Neill discusses January transfer plans as Osmand blow revealed",
+   "link": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "source": "Sky Sports",
+   "published": "2026-12-04T15:27:00Z",
+   "teams": []
   },
   {
    "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
@@ -94,13 +101,6 @@
    "link": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending",
    "source": "The Guardian",
    "published": "2026-09-08T17:00:44Z",
-   "teams": []
-  },
-  {
-   "title": "A window tax to curb the Premier League’s big spenders | Brief letters",
-   "link": "https://www.theguardian.com/football/2026/sep/04/a-window-tax-to-curb-the-premier-leagues-big-spenders",
-   "source": "The Guardian",
-   "published": "2026-09-04T16:53:12Z",
    "teams": []
   }
  ]
