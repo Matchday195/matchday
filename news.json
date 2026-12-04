@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-04T12:45:28Z",
+ "updated": "2026-12-04T14:21:52Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Liverpool latest: Nyoni signs new long-term contract",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-04T14:05:00Z",
+   "teams": [
+    "LIV"
+   ]
+  },
   {
    "title": "Euro latest: Valverde pens new Real Madrid contract",
    "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
@@ -22,6 +31,15 @@
    "published": "2026-12-04T08:00:00Z",
    "teams": [
     "MUN"
+   ]
+  },
+  {
+   "title": "Arsenal latest: No plans to send Dowman on loan, says Arteta",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-02T23:20:00Z",
+   "teams": [
+    "ARS"
    ]
   },
   {
