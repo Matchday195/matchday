@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-06T14:20:33Z",
+ "updated": "2026-12-06T22:01:56Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Transfer Centre LIVE! January will be important for Arsenal, says Wright",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-06T20:30:00Z",
+   "teams": [
+    "ARS"
+   ]
+  },
+  {
+   "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+   "link": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+   "source": "The Guardian",
+   "published": "2026-12-06T14:51:44Z",
+   "teams": [
+    "MCI"
+   ]
+  },
   {
    "title": "Ten of the best-value deals from this summer’s transfer window",
    "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
