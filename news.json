@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-08T15:24:27Z",
+ "updated": "2026-12-09T01:26:44Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+   "link": "https://www.skysports.com/football/news/11095/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:30:00Z",
+   "teams": [
+    "LIV"
+   ]
+  },
+  {
+   "title": "Transfer Centre LIVE! Poch reveals chat with Sir Alex about January transfers",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-08T19:45:00Z",
+   "teams": []
+  },
   {
    "title": "Liverpool latest: Alisson reiterates desire to extend contract",
    "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -16,30 +32,12 @@
    ]
   },
   {
-   "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-   "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-   "source": "The Guardian",
-   "published": "2026-12-08T10:25:43Z",
-   "teams": [
-    "ARS"
-   ]
-  },
-  {
    "title": "Rice signs new Arsenal contract until 2031",
    "link": "https://www.skysports.com/football/news/11095/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
    "source": "Sky Sports",
    "published": "2026-12-08T10:00:00Z",
    "teams": [
     "ARS"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! 'Haaland's priority is to join Barca' - and Flick wants him",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-08T07:51:00Z",
-   "teams": [
-    "BAR"
    ]
   },
   {
@@ -74,13 +72,6 @@
     "CHE",
     "MCI"
    ]
-  },
-  {
-   "title": "MLS’s transfer window and the spending line that keeps going up",
-   "link": "https://www.theguardian.com/football/2026/sep/08/mls-transfer-window-spending",
-   "source": "The Guardian",
-   "published": "2026-09-08T17:00:44Z",
-   "teams": []
   }
  ]
 }
