@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:32:18Z",
+ "updated": "2026-12-10T20:06:33Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,11 +7,29 @@
  ],
  "items": [
   {
-   "title": "Transfer Centre LIVE! Poch reveals chat with Sir Alex about January transfers",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-08T19:45:00Z",
+   "title": "Five forgotten Premier League players who should make a move in January",
+   "link": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+   "source": "The Guardian",
+   "published": "2026-12-10T12:00:27Z",
    "teams": []
+  },
+  {
+   "title": "Emery signs new long-term Aston Villa deal",
+   "link": "https://www.skysports.com/football/news/11095/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+   "source": "Sky Sports",
+   "published": "2026-12-10T10:41:00Z",
+   "teams": [
+    "AVL"
+   ]
+  },
+  {
+   "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+   "link": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+   "source": "The Guardian",
+   "published": "2026-12-10T10:32:00Z",
+   "teams": [
+    "AVL"
+   ]
   },
   {
    "title": "Ten of the best-value deals from this summer’s transfer window",
