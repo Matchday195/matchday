@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:40:39Z",
+ "updated": "2026-12-12T19:29:05Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,12 +7,12 @@
  ],
  "items": [
   {
-   "title": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "title": "Liverpool latest: Szoboszlai targets improvement in final third",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
-   "published": "2026-12-11T13:58:00Z",
+   "published": "2026-12-12T18:47:00Z",
    "teams": [
-    "CHE"
+    "LIV"
    ]
   },
   {
@@ -32,15 +32,6 @@
    "teams": []
   },
   {
-   "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-   "link": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-   "source": "The Guardian",
-   "published": "2026-12-10T10:32:00Z",
-   "teams": [
-    "AVL"
-   ]
-  },
-  {
    "title": "Ten of the best-value deals from this summer’s transfer window",
    "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
    "source": "The Guardian",
@@ -53,15 +44,6 @@
    "source": "The Guardian",
    "published": "2026-09-22T08:59:39Z",
    "teams": []
-  },
-  {
-   "title": "All change for Maresca: the data behind Manchester City’s rapid player turnover",
-   "link": "https://www.theguardian.com/football/2026/sep/12/all-change-for-maresca-the-data-behind-manchester-citys-rapid-player-turnover",
-   "source": "The Guardian",
-   "published": "2026-09-12T07:00:27Z",
-   "teams": [
-    "MCI"
-   ]
   }
  ]
 }
