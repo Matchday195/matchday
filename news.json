@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:29:05Z",
+ "updated": "2026-12-13T08:09:00Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,13 +7,21 @@
  ],
  "items": [
   {
-   "title": "Liverpool latest: Szoboszlai targets improvement in final third",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-12T18:47:00Z",
+   "title": "Vancouver Whitecaps to host MLS Cup againstNew England as relocation rumors swirl",
+   "link": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
+   "source": "The Guardian",
+   "published": "2026-12-13T04:20:08Z",
    "teams": [
-    "LIV"
+    "VAN",
+    "N-ENG"
    ]
+  },
+  {
+   "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
+   "source": "The Guardian",
+   "published": "2026-12-12T20:00:43Z",
+   "teams": []
   },
   {
    "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
