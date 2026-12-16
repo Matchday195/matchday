@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:11:50Z",
+ "updated": "2026-12-16T16:16:35Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,12 +7,32 @@
  ],
  "items": [
   {
-   "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
-   "link": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "title": "Hall and Robinson among Man Utd January targets but not Balogun",
+   "link": "https://www.skysports.com/football/news/11095/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
    "source": "Sky Sports",
-   "published": "2026-12-15T22:00:00Z",
+   "published": "2026-12-16T14:45:00Z",
    "teams": [
-    "SUN"
+    "MUN"
+   ]
+  },
+  {
+   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+   "link": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "source": "Sky Sports",
+   "published": "2026-12-16T14:00:00Z",
+   "teams": [
+    "CHE",
+    "LIV",
+    "ASM"
+   ]
+  },
+  {
+   "title": "'We're not at our top yet' - Timber signs new Arsenal contract",
+   "link": "https://www.skysports.com/football/news/11095/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+   "source": "Sky Sports",
+   "published": "2026-12-16T10:00:00Z",
+   "teams": [
+    "ARS"
    ]
   },
   {
@@ -34,15 +54,6 @@
    ]
   },
   {
-   "title": "Man Utd latest: Transfer Talk Podcast - Who will lead Jan recruitment?",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-15T17:00:00Z",
-   "teams": [
-    "MUN"
-   ]
-  },
-  {
    "title": "Arsenal latest: Gunners intensifying Nusa interest - Transfer Talk Podcast",
    "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
@@ -52,29 +63,13 @@
    ]
   },
   {
-   "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-   "link": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-   "source": "The Guardian",
-   "published": "2026-12-15T15:03:39Z",
-   "teams": [
-    "LIV"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
+   "title": "Transfer Centre LIVE! Nusa 'top of list' for Arsenal so will January move happen?",
    "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "source": "Sky Sports",
    "published": "2026-12-15T08:25:00Z",
    "teams": [
-    "MUN"
+    "ARS"
    ]
-  },
-  {
-   "title": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
-   "link": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-   "source": "The Guardian",
-   "published": "2026-12-14T12:00:51Z",
-   "teams": []
   },
   {
    "title": "Five forgotten Premier League players who should make a move in January",
