@@ -1,11 +1,31 @@
 {
- "updated": "2026-12-17T10:28:05Z",
+ "updated": "2026-12-17T16:53:15Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Fulham latest: Arbeloa cites Leeds example as he targets turnaround",
+   "link": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "published": "2026-12-17T13:00:00Z",
+   "teams": [
+    "FUL",
+    "LEE"
+   ]
+  },
+  {
+   "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+   "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+   "source": "The Guardian",
+   "published": "2026-12-17T10:25:31Z",
+   "teams": [
+    "MUN",
+    "NAS"
+   ]
+  },
   {
    "title": "Arsenal latest: Which Gunners contracts still need to be sorted?",
    "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -26,16 +46,6 @@
    ]
   },
   {
-   "title": "Papers: Man Utd make Dortmund defender prime January target",
-   "link": "https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-16T23:00:00Z",
-   "teams": [
-    "MUN",
-    "BVB"
-   ]
-  },
-  {
    "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
    "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
    "source": "The Guardian",
@@ -45,32 +55,12 @@
    ]
   },
   {
-   "title": "Arsenal Women agree deal to appoint Cushing",
-   "link": "https://www.skysports.com/football/news/11095/13624533/arsenal-women-agree-deal-to-appoint-nick-cushing-as-head-coach",
+   "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+   "link": "https://www.skysports.com/football/news/11095/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
    "source": "Sky Sports",
-   "published": "2026-12-16T16:41:00Z",
-   "teams": [
-    "ARS"
-   ]
-  },
-  {
-   "title": "Hall and Robinson among Man Utd January targets but not Balogun",
-   "link": "https://www.skysports.com/football/news/11095/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-   "source": "Sky Sports",
-   "published": "2026-12-16T14:45:00Z",
+   "published": "2026-12-16T11:00:00Z",
    "teams": [
     "MUN"
-   ]
-  },
-  {
-   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-   "link": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "source": "Sky Sports",
-   "published": "2026-12-16T14:00:00Z",
-   "teams": [
-    "CHE",
-    "LIV",
-    "ASM"
    ]
   },
   {
