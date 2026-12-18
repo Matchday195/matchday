@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:27:45Z",
+ "updated": "2026-12-18T13:16:07Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,21 +7,26 @@
  ],
  "items": [
   {
+   "title": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+   "source": "The Guardian",
+   "published": "2026-12-18T13:04:55Z",
+   "teams": []
+  },
+  {
+   "title": "Maresca: Appeal process will not impact players wanting to join in January",
+   "link": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+   "source": "Sky Sports",
+   "published": "2026-12-18T10:50:00Z",
+   "teams": []
+  },
+  {
    "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
    "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "source": "Sky Sports",
    "published": "2026-12-17T22:58:00Z",
    "teams": [
     "ARS"
-   ]
-  },
-  {
-   "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-17T21:11:00Z",
-   "teams": [
-    "CHE"
    ]
   },
   {
@@ -42,15 +47,6 @@
    "teams": [
     "MUN",
     "NAS"
-   ]
-  },
-  {
-   "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
-   "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
-   "source": "The Guardian",
-   "published": "2026-12-16T17:17:47Z",
-   "teams": [
-    "ARS"
    ]
   },
   {
