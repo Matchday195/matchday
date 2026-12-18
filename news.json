@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-17T21:07:39Z",
+ "updated": "2026-12-18T00:57:42Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-17T22:58:00Z",
+   "teams": [
+    "ARS"
+   ]
+  },
+  {
+   "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-17T21:11:00Z",
+   "teams": [
+    "CHE"
+   ]
+  },
   {
    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
    "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
@@ -24,16 +42,6 @@
    "teams": [
     "MUN",
     "NAS"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-17T07:40:00Z",
-   "teams": [
-    "MUN",
-    "BAR"
    ]
   },
   {
