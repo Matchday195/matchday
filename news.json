@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-18T22:23:24Z",
+ "updated": "2026-12-19T07:45:46Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+   "link": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+   "source": "Sky Sports",
+   "published": "2026-12-18T23:18:00Z",
+   "teams": [
+    "MUN"
+   ]
+  },
   {
    "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
    "link": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
@@ -32,15 +41,6 @@
    "teams": []
   },
   {
-   "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-17T22:58:00Z",
-   "teams": [
-    "ARS"
-   ]
-  },
-  {
    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
    "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
    "source": "The Guardian",
@@ -48,6 +48,15 @@
    "teams": [
     "ARS",
     "RBL"
+   ]
+  },
+  {
+   "title": "USA working on deal to appoint Martinez as Pochettino successor",
+   "link": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+   "source": "Sky Sports",
+   "published": "2026-12-17T18:58:00Z",
+   "teams": [
+    "N-USA"
    ]
   },
   {
