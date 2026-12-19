@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-19T07:45:46Z",
+ "updated": "2026-12-19T14:01:29Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-19T09:23:00Z",
+   "teams": []
+  },
   {
    "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
    "link": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
@@ -25,22 +32,6 @@
    ]
   },
   {
-   "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
-   "link": "https://www.skysports.com/football/news/11095/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
-   "source": "Sky Sports",
-   "published": "2026-12-18T16:35:00Z",
-   "teams": [
-    "N-IND"
-   ]
-  },
-  {
-   "title": "Maresca: Appeal process will not impact players wanting to join in January",
-   "link": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
-   "source": "Sky Sports",
-   "published": "2026-12-18T10:50:00Z",
-   "teams": []
-  },
-  {
    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
    "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
    "source": "The Guardian",
@@ -48,15 +39,6 @@
    "teams": [
     "ARS",
     "RBL"
-   ]
-  },
-  {
-   "title": "USA working on deal to appoint Martinez as Pochettino successor",
-   "link": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-   "source": "Sky Sports",
-   "published": "2026-12-17T18:58:00Z",
-   "teams": [
-    "N-USA"
    ]
   },
   {
