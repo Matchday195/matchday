@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:48:02Z",
+ "updated": "2026-12-20T17:41:59Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,22 +7,13 @@
  ],
  "items": [
   {
-   "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
-   "link": "https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
-   "source": "Sky Sports",
-   "published": "2026-12-19T22:30:00Z",
+   "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+   "link": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+   "source": "The Guardian",
+   "published": "2026-12-20T16:12:41Z",
    "teams": [
-    "ARS",
-    "MUN"
-   ]
-  },
-  {
-   "title": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
-   "link": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
-   "source": "Sky Sports",
-   "published": "2026-12-19T20:20:00Z",
-   "teams": [
-    "TOT"
+    "EVE",
+    "NFO"
    ]
   },
   {
