@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:09:32Z",
+ "updated": "2026-12-21T23:46:57Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,10 +7,28 @@
  ],
  "items": [
   {
-   "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+   "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
    "link": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
    "source": "The Guardian",
-   "published": "2026-12-21T15:44:46Z",
+   "published": "2026-12-21T19:10:44Z",
+   "teams": [
+    "MUN"
+   ]
+  },
+  {
+   "title": "EFL latest: Burnley hit with transfer embargo",
+   "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "source": "Sky Sports",
+   "published": "2026-12-21T18:40:00Z",
+   "teams": [
+    "BUR"
+   ]
+  },
+  {
+   "title": "Transfer Centre LIVE! Watkins rules out PL return amid Man Utd links",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-21T18:00:00Z",
    "teams": [
     "MUN"
    ]
@@ -40,24 +58,6 @@
    "published": "2026-12-21T11:08:29Z",
    "teams": [
     "CHE"
-   ]
-  },
-  {
-   "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-21T09:00:00Z",
-   "teams": [
-    "TOT"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! Gary Neville on why Man Utd need 'three defenders'",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-21T06:00:00Z",
-   "teams": [
-    "MUN"
    ]
   },
   {
