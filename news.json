@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:34:11Z",
+ "updated": "2026-12-22T20:31:14Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,20 +7,39 @@
  ],
  "items": [
   {
+   "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-22T17:00:00Z",
+   "teams": [
+    "LIV",
+    "BAY"
+   ]
+  },
+  {
+   "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+   "link": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+   "source": "The Guardian",
+   "published": "2026-12-22T16:32:04Z",
+   "teams": [
+    "CHE"
+   ]
+  },
+  {
+   "title": "Man Utd latest: Poch targetting early January deals",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-22T16:00:00Z",
+   "teams": [
+    "MUN"
+   ]
+  },
+  {
    "title": "Every Premier League club's January transfer plans revealed",
    "link": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
    "source": "Sky Sports",
    "published": "2026-12-22T13:51:00Z",
    "teams": []
-  },
-  {
-   "title": "Spurs latest: Richarlison agrees to join Trabzonspor",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-22T12:36:00Z",
-   "teams": [
-    "TOT"
-   ]
   },
   {
    "title": "Transfer Centre LIVE! Send us your January transfer window questions",
@@ -45,24 +64,6 @@
    "published": "2026-12-21T14:00:00Z",
    "teams": [
     "MUN"
-   ]
-  },
-  {
-   "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-   "link": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-   "source": "The Guardian",
-   "published": "2026-12-21T11:23:21Z",
-   "teams": [
-    "TOT"
-   ]
-  },
-  {
-   "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-   "source": "The Guardian",
-   "published": "2026-12-21T11:08:29Z",
-   "teams": [
-    "CHE"
    ]
   },
   {
