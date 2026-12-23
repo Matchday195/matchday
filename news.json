@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:06:45Z",
+ "updated": "2026-12-23T14:50:36Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,13 +7,21 @@
  ],
  "items": [
   {
-   "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-   "link": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+   "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+   "link": "https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
    "source": "Sky Sports",
-   "published": "2026-12-22T22:51:00Z",
+   "published": "2026-12-23T10:44:00Z",
    "teams": [
-    "MUN",
-    "ESP"
+    "MCI"
+   ]
+  },
+  {
+   "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+   "link": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+   "source": "The Guardian",
+   "published": "2026-12-23T10:00:31Z",
+   "teams": [
+    "CHE"
    ]
   },
   {
@@ -36,15 +44,6 @@
    ]
   },
   {
-   "title": "Man Utd latest: Poch targetting early January deals",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-22T16:00:00Z",
-   "teams": [
-    "MUN"
-   ]
-  },
-  {
    "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
    "link": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "source": "Sky Sports",
@@ -59,11 +58,13 @@
    "teams": []
   },
   {
-   "title": "Transfer Centre LIVE! Your January transfer window questions answered",
+   "title": "Transfer Centre LIVE! Man Utd should sign Lewandowski on loan, says Scholes",
    "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "source": "Sky Sports",
    "published": "2026-12-22T11:30:00Z",
-   "teams": []
+   "teams": [
+    "MUN"
+   ]
   },
   {
    "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
@@ -89,13 +90,6 @@
    "link": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
    "source": "The Guardian",
    "published": "2026-12-10T12:00:27Z",
-   "teams": []
-  },
-  {
-   "title": "Ten of the best-value deals from this summer’s transfer window",
-   "link": "https://www.theguardian.com/football/2026/sep/23/summer-football-transfer-window-best-value-deals",
-   "source": "The Guardian",
-   "published": "2026-09-23T11:25:10Z",
    "teams": []
   }
  ]
