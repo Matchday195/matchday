@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:19:40Z",
+ "updated": "2026-12-24T15:04:21Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,21 +7,40 @@
  ],
  "items": [
   {
+   "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-24T12:20:00Z",
+   "teams": [
+    "ARS"
+   ]
+  },
+  {
+   "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-24T12:00:00Z",
+   "teams": [
+    "TOT"
+   ]
+  },
+  {
+   "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+   "link": "https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+   "source": "Sky Sports",
+   "published": "2026-12-24T11:55:00Z",
+   "teams": [
+    "IPS",
+    "N-ENG"
+   ]
+  },
+  {
    "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
    "link": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
    "source": "Sky Sports",
    "published": "2026-12-23T14:55:00Z",
    "teams": [
     "ARS"
-   ]
-  },
-  {
-   "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
-   "link": "https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
-   "source": "Sky Sports",
-   "published": "2026-12-23T10:44:00Z",
-   "teams": [
-    "MCI"
    ]
   },
   {
@@ -50,28 +69,10 @@
    "teams": []
   },
   {
-   "title": "Transfer Centre LIVE! Man Utd should sign Lewandowski on loan, says Scholes",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-22T11:30:00Z",
-   "teams": [
-    "MUN"
-   ]
-  },
-  {
    "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
    "link": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
    "source": "The Guardian",
    "published": "2026-12-21T19:10:44Z",
-   "teams": [
-    "MUN"
-   ]
-  },
-  {
-   "title": "Man Utd's most significant transfer window ever - but can they spend?",
-   "link": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
-   "source": "Sky Sports",
-   "published": "2026-12-21T14:00:00Z",
    "teams": [
     "MUN"
    ]
