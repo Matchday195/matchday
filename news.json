@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-25T07:36:03Z",
+ "updated": "2026-12-25T15:09:59Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Aston Villa latest: Buendia pens new Villa deal",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-25T10:03:00Z",
+   "teams": [
+    "AVL"
+   ]
+  },
+  {
+   "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+   "link": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+   "source": "The Guardian",
+   "published": "2026-12-25T08:00:49Z",
+   "teams": []
+  },
   {
    "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
    "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -32,15 +48,6 @@
    "teams": [
     "IPS",
     "N-ENG"
-   ]
-  },
-  {
-   "title": "Chelsea latest: Penders signs contract extension",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-24T11:38:00Z",
-   "teams": [
-    "CHE"
    ]
   },
   {
