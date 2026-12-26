@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:25:16Z",
+ "updated": "2026-12-26T19:04:03Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,11 +7,23 @@
  ],
  "items": [
   {
-   "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-   "link": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-   "source": "The Guardian",
-   "published": "2026-12-25T08:00:49Z",
-   "teams": []
+   "title": "Transfer Centre LIVE! 'Bayern Munich weighing up January move for Rashford'",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-26T18:00:00Z",
+   "teams": [
+    "BAY"
+   ]
+  },
+  {
+   "title": "Ipswich show signs of life in draw with Brentford",
+   "link": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+   "source": "Sky Sports",
+   "published": "2026-12-26T17:05:00Z",
+   "teams": [
+    "BRE",
+    "IPS"
+   ]
   },
   {
    "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
@@ -30,13 +42,6 @@
    "teams": [
     "CHE"
    ]
-  },
-  {
-   "title": "Every Premier League club's January transfer plans revealed",
-   "link": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-   "source": "Sky Sports",
-   "published": "2026-12-22T13:51:00Z",
-   "teams": []
   },
   {
    "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
