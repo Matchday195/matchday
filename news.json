@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:58:01Z",
+ "updated": "2026-12-28T18:54:39Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,13 +7,52 @@
  ],
  "items": [
   {
-   "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+   "title": "Transfer Centre LIVE Retire after 1,000 goals? Ronaldo gives update on future",
    "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "source": "Sky Sports",
-   "published": "2026-12-27T08:26:00Z",
+   "published": "2026-12-28T18:30:00Z",
+   "teams": []
+  },
+  {
+   "title": "Arsenal latest: French club want to sign highly-rated academy player",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-28T17:49:00Z",
    "teams": [
-    "ESP"
+    "ARS"
    ]
+  },
+  {
+   "title": "Forest latest: Atalanta's Ederson targeted",
+   "link": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "published": "2026-12-28T17:45:00Z",
+   "teams": [
+    "ATA"
+   ]
+  },
+  {
+   "title": "Man City latest: Maresca seeing signs of consistency needed for title challenge",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2026-12-28T13:30:00Z",
+   "teams": [
+    "MCI"
+   ]
+  },
+  {
+   "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+   "source": "The Guardian",
+   "published": "2026-12-28T10:00:19Z",
+   "teams": []
+  },
+  {
+   "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+   "source": "The Guardian",
+   "published": "2026-12-28T10:00:16Z",
+   "teams": []
   },
   {
    "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
