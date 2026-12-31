@@ -1,11 +1,62 @@
 {
- "updated": "2026-12-31T16:18:01Z",
+ "updated": "2026-12-31T22:08:03Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+   "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+   "source": "The Guardian",
+   "published": "2026-12-31T21:00:19Z",
+   "teams": [
+    "EVE",
+    "ESP"
+   ]
+  },
+  {
+   "title": "Five great Premier League free transfers, from Gullit to Okocha",
+   "link": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+   "source": "The Guardian",
+   "published": "2026-12-31T18:00:02Z",
+   "teams": []
+  },
+  {
+   "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+   "link": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+   "source": "The Guardian",
+   "published": "2026-12-31T17:43:10Z",
+   "teams": [
+    "MUN",
+    "RMA"
+   ]
+  },
+  {
+   "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2026-12-31T17:00:00Z",
+   "teams": []
+  },
+  {
+   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+   "link": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+   "source": "Sky Sports",
+   "published": "2026-12-31T17:00:00Z",
+   "teams": []
+  },
+  {
+   "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+   "link": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+   "source": "Sky Sports",
+   "published": "2026-12-31T16:14:00Z",
+   "teams": [
+    "MUN",
+    "RMA"
+   ]
+  },
   {
    "title": "Farke signs new Leeds contract",
    "link": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
@@ -30,17 +81,6 @@
    "source": "Sky Sports",
    "published": "2026-12-31T12:58:00Z",
    "teams": [
-    "CHE"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:14:00Z",
-   "teams": [
-    "ARS",
-    "BOU",
     "CHE"
    ]
   },
@@ -73,16 +113,6 @@
    "source": "The Guardian",
    "published": "2026-12-30T13:04:08Z",
    "teams": []
-  },
-  {
-   "title": "WSL latest: Man Utd forward Schuller to join Frankfurt on loan",
-   "link": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
-   "source": "Sky Sports",
-   "published": "2026-12-30T12:20:00Z",
-   "teams": [
-    "MUN",
-    "SGE"
-   ]
   },
   {
    "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
@@ -131,6 +161,13 @@
    "teams": [
     "MUN"
    ]
+  },
+  {
+   "title": "January transfer window 2027 - all you need to know ahead of opening",
+   "link": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+   "source": "Sky Sports",
+   "published": "2026-12-18T10:00:00Z",
+   "teams": []
   },
   {
    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
