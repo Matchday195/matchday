@@ -1,11 +1,27 @@
 {
- "updated": "2026-12-31T22:08:03Z",
+ "updated": "2027-01-01T03:09:35Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+   "link": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+   "source": "The Guardian",
+   "published": "2027-01-01T00:00:05Z",
+   "teams": [
+    "MUN"
+   ]
+  },
+  {
+   "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+   "link": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+   "source": "The Guardian",
+   "published": "2026-12-31T22:14:30Z",
+   "teams": []
+  },
   {
    "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
    "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
