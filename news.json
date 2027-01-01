@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:45:53Z",
+ "updated": "2027-01-01T19:44:25Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
@@ -7,22 +7,40 @@
  ],
  "items": [
   {
-   "title": "EFL latest: Former Brighton winger March joins Charlton",
-   "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+   "title": "Chelsea latest: 'Roma in talks to sign Garnacho'",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
-   "published": "2027-01-01T11:36:00Z",
+   "published": "2027-01-01T19:28:00Z",
    "teams": [
-    "BHA"
+    "CHE",
+    "ROM"
    ]
   },
   {
-   "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
-   "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-   "source": "The Guardian",
-   "published": "2027-01-01T11:29:05Z",
+   "title": "Transfer Centre LIVE! 'AC Milan and Man Utd begin Amad talks'",
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "source": "Sky Sports",
+   "published": "2027-01-01T18:30:00Z",
    "teams": [
-    "RMA"
+    "MUN",
+    "MIL"
    ]
+  },
+  {
+   "title": "Man Utd latest: Poch will think long term with transfer window dealings",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "published": "2027-01-01T14:02:00Z",
+   "teams": [
+    "MUN"
+   ]
+  },
+  {
+   "title": "January transfer window 2027 - all you need to know",
+   "link": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+   "source": "Sky Sports",
+   "published": "2027-01-01T09:00:00Z",
+   "teams": []
   },
   {
    "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
@@ -65,66 +83,6 @@
    "teams": [
     "MUN",
     "RMA"
-   ]
-  },
-  {
-   "title": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
-   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:00:00Z",
-   "teams": []
-  },
-  {
-   "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-   "link": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-   "source": "Sky Sports",
-   "published": "2026-12-31T17:00:00Z",
-   "teams": []
-  },
-  {
-   "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-   "link": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-   "source": "Sky Sports",
-   "published": "2026-12-31T16:14:00Z",
-   "teams": [
-    "MUN",
-    "RMA"
-   ]
-  },
-  {
-   "title": "Farke signs new Leeds contract",
-   "link": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-   "source": "Sky Sports",
-   "published": "2026-12-31T14:00:00Z",
-   "teams": [
-    "LEE"
-   ]
-  },
-  {
-   "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-   "link": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-   "source": "The Guardian",
-   "published": "2026-12-31T13:13:57Z",
-   "teams": [
-    "ARS"
-   ]
-  },
-  {
-   "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
-   "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:58:00Z",
-   "teams": [
-    "CHE"
-   ]
-  },
-  {
-   "title": "Dowman signs first professional Arsenal contract after turning 17",
-   "link": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-   "source": "Sky Sports",
-   "published": "2026-12-31T12:00:00Z",
-   "teams": [
-    "ARS"
    ]
   },
   {
@@ -195,13 +153,6 @@
    "teams": [
     "MUN"
    ]
-  },
-  {
-   "title": "January transfer window 2027 - all you need to know",
-   "link": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
-   "source": "Sky Sports",
-   "published": "2026-12-18T10:00:00Z",
-   "teams": []
   },
   {
    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
