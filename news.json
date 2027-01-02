@@ -1,11 +1,21 @@
 {
- "updated": "2027-01-02T01:10:23Z",
+ "updated": "2027-01-02T08:25:07Z",
  "sources": [
   "Sky Sports",
   "The Guardian",
   "The Guardian"
  ],
  "items": [
+  {
+   "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+   "link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+   "source": "The Guardian",
+   "published": "2027-01-02T08:10:41Z",
+   "teams": [
+    "BHA",
+    "MUN"
+   ]
+  },
   {
    "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
    "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
